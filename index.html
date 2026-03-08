@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Spider-Man Metallic</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(135deg,#000,#1a1a1a,#0a0a0a);
+color:white;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+padding:20px 40px;
+background:#0b0b0b;
+position:sticky;
+top:0;
+}
+
+nav h1{
+color:silver;
+letter-spacing:3px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+}
+
+nav a:hover{
+color:silver;
+}
+
+/* HERO */
+
+.hero{
+height:90vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:radial-gradient(circle,#8b0000,#000);
+}
+
+.hero h2{
+font-size:70px;
+background:linear-gradient(90deg,#ffffff,#c0c0c0);
+-webkit-background-clip:text;
+color:transparent;
+}
+
+.btn{
+margin-top:20px;
+padding:12px 35px;
+border:none;
+border-radius:30px;
+background:linear-gradient(45deg,#c0c0c0,#6e6e6e);
+font-weight:bold;
+cursor:pointer;
+}
+
+/* GALLERY */
+
+.gallery{
+padding:70px;
+text-align:center;
+}
+
+.gallery h2{
+color:silver;
+margin-bottom:40px;
+}
+
+.characters{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:30px;
+}
+
+.char{
+padding:25px;
+width:220px;
+border-radius:15px;
+background:linear-gradient(145deg,#1a1a1a,#2a2a2a);
+transition:0.3s;
+cursor:pointer;
+}
+
+.char:hover{
+transform:scale(1.1);
+box-shadow:0 0 20px red;
+}
+
+/* CONTACT */
+
+.contact{
+text-align:center;
+padding:70px;
+background:#050505;
+}
+
+.contact a{
+display:block;
+margin:10px;
+color:white;
+text-decoration:none;
+}
+
+.contact a:hover{
+color:silver;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:20px;
+color:silver;
+background:black;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+
+<h1>SPIDER-MAN</h1>
+
+<div>
+<a href="#">Home</a>
+<a href="#gallery">Characters</a>
+<a href="#contact">Contact</a>
+</div>
+
+</nav>
+
+
+<section class="hero">
+
+<div>
+
+<h2>SPIDER-MAN</h2>
+<p>Swing Into Action</p>
+
+<a href="#gallery">
+<button class="btn">Explore</button>
+</a>
+
+</div>
+
+</section>
+
+
+<section class="gallery" id="gallery">
+
+<h2>Spider-Man Characters</h2>
+
+<div class="characters">
+
+<div class="char">
+<h3>Peter Parker</h3>
+<p>The original Spider-Man with genius intelligence.</p>
+</div>
+
+<div class="char">
+<h3>Miles Morales</h3>
+<p>A young hero with invisibility and electric venom power.</p>
+</div>
+
+<div class="char">
+<h3>Iron Spider</h3>
+<p>Spider-Man suit created with advanced Stark technology.</p>
+</div>
+
+<div class="char">
+<h3>Spider-Gwen</h3>
+<p>Another universe hero with incredible agility.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section class="contact" id="contact">
+
+<h2>Contact Me</h2>
+
+<a href="https://instagram.com/xxsyaaaaaaaa._">
+Email: keisyarahim5@gmail.com
+</a>
+
+<a href="https://wa.me/6283286214900">
+WhatsApp: +62 0831-2345-6789
+</a>
+
+</section>
+
+
+<footer>
+
+Design by Keisya Rahim
+
+</footer>
+
+</body>
+</html>
